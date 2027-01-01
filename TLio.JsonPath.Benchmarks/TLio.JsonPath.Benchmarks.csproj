@@ -27,7 +27,7 @@
     <!-- Hyperbee.Json leaks SourceLink (build-time tooling) into its dependents. Keep its build targets out of this project. -->
     <PackageReference Include="Microsoft.SourceLink.GitHub" Version="10.0.300" ExcludeAssets="all" />
     <PackageReference Include="Microsoft.SourceLink.Common" Version="10.0.300" ExcludeAssets="all" />
-    <PackageReference Include="Microsoft.Build.Tasks.Git" Version="10.0.300" ExcludeAssets="all" />
+    <PackageReference Include="Microsoft.Build.Tasks.Git" Version="11.0.101" ExcludeAssets="all" />
     <PackageReference Include="BenchmarkDotNet" Version="0.14.0" />
     <PackageReference Include="Hyperbee.Json" Version="3.3.2" />
     <PackageReference Include="JsonPath.Net" Version="3.0.2" />
