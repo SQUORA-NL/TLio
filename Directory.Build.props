@@ -110,7 +110,7 @@
   <!-- Coverage: every test project can produce a Cobertura report with
        the XPlat Code Coverage collector (see ci.yml). CI uploads it; nothing gates on it. -->
   <ItemGroup Condition="'$(MSBuildProjectExtension)' == '.csproj' And $(MSBuildProjectName.EndsWith('Tests'))">
-    <PackageReference Include="coverlet.collector" Version="6.0.4" PrivateAssets="all" />
+    <PackageReference Include="coverlet.collector" Version="10.1.1" PrivateAssets="all" />
   </ItemGroup>
 
 </Project>
